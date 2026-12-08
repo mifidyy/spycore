@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.numba_cache/
+.ipynb_checkpoints/
+
+# local settings and secrets
+.env
+.env.*
+*.env
+*.local
+*.sqlite
+*.sqlite-journal
+
+# data and generated outputs (they live in $TF2SPY_DATA, outside the repo)
+/data/
+/findings/
+*.dem
+*.npz
+*.npy
+*.pkl
+*.pt
+*.onnx
+*.csv.gz
+
+# editors / OS / agents
+.idea/
+.vscode/
+*.swp
+*.save
+*~
+.DS_Store
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Rust parser build output
+demo/parser_rs/target/
+demo/parser_rs/build.log
+
+# third-party text kept only locally: tutorial transcripts and copied Discord definitions
+docs/circlestrafing/transcripts/
+docs/circlestrafing/DiscordServerDefinitions.md
+docs/circlestrafing/QUESTIONS.md
